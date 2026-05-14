@@ -1,0 +1,9 @@
+{
+  "name": "totalplay-valor-reclutamiento",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Totalplay AI recruitment value calculator with email-PDF support.",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

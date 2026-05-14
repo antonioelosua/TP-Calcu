@@ -1,0 +1,14 @@
+# Copia este archivo a .env.local para desarrollo local (vercel dev).
+# En producción, configura estas mismas variables en Vercel:
+# Settings → Environment Variables.
+
+# Resend API key — obtén en https://resend.com/api-keys
+RESEND_API_KEY=re_XXXXXXXXXXXXXXXXXXXXXX
+
+# Dirección desde la cual salen los emails.
+# Para pruebas usa onboarding@resend.dev (solo entrega a tu email registrado en Resend).
+# En producción usa un email de un dominio verificado en Resend.
+FROM_EMAIL=Totalplay <calculadora@totalplay.com.mx>
+
+# Buzón interno para copia oculta en cada envío. Deja vacío para no copiar.
+BCC_EMAIL=ventas@totalplay.com.mx
